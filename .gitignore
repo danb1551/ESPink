@@ -1,0 +1,6 @@
+.pio/
+.vscode/
+include/server_config.hpp
+server/data/
+server/.venv/
+__pycache__/
